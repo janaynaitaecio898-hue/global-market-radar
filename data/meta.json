@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:33:42.713223+00:00",
+  "generated_at": "2026-12-18T21:53:38.804271+00:00",
   "version": "1.7",
   "status": "degraded",
   "notes": [
@@ -23,6 +23,7 @@
     "xauusd: HTTP Error 404: Not Found",
     "cl.f: HTTP Error 404: Not Found",
     "hg.f: HTTP Error 404: Not Found",
+    "eia_energy: HTTP Error 403: Forbidden",
     "yahoo_finance: HTTP Error 404: Not Found"
   ]
 }
