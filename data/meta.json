@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:52:57.295564+00:00",
+  "generated_at": "2026-12-22T22:58:42.831639+00:00",
   "version": "1.7",
   "status": "degraded",
   "notes": [
@@ -23,7 +23,6 @@
     "xauusd: HTTP Error 404: Not Found",
     "cl.f: HTTP Error 404: Not Found",
     "hg.f: HTTP Error 404: Not Found",
-    "bls_macro: The read operation timed out",
     "eia_energy: HTTP Error 403: Forbidden",
     "yahoo_finance: HTTP Error 404: Not Found"
   ]
